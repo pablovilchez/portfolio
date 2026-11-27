@@ -2,7 +2,9 @@
   <a href="./README.md">🇬🇧 English</a> | <b>🇪🇸 Español</b>
 </div>
 
-# Pablo Vílchez — Ingeniero Full-Stack & Flutter
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Pablo Vílchez — Ingeniero Full-Stack & Flutter" />
+</p>
 
 Ingeniero de software especializado en diseñar, desarrollar y publicar aplicaciones **Flutter** en producción y backends en **Dart / Serverpod** para **iOS, Android, Desktop y Web**. Formado en **42 Málaga** con una base sólida en programación de sistemas, redes y arquitectura limpia.
 

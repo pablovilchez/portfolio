@@ -2,7 +2,9 @@
   <b>🇬🇧 English</b> | <a href="./README.es.md">🇪🇸 Español</a>
 </div>
 
-# Pablo Vílchez — Full-Stack & Flutter Engineer
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Pablo Vílchez — Full-Stack & Flutter Engineer" />
+</p>
 
 Software engineer specialized in designing, building, and shipping production **Flutter** apps and **Dart / Serverpod** backends for **iOS, Android, Desktop, and Web**. Trained at **42 Málaga** with a strong foundation in systems programming, networking, and clean architecture.
 
