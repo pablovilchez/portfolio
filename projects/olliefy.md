@@ -44,4 +44,9 @@ In this project, I acted as both **Product Manager** and **Lead Developer**—ow
 
 ## 🖼️ Screenshots
 
-> *Screenshots and direct store badges coming soon — visit [olliefy.com](https://olliefy.com) for more details.*
+<p align="center">
+  <img src="../assets/olliefy/map.jpg" width="22%" alt="Skate Spots Map" />
+  <img src="../assets/olliefy/feed.jpg" width="22%" alt="Video Clips Feed" />
+  <img src="../assets/olliefy/marketplace.jpg" width="22%" alt="Gear Marketplace" />
+  <img src="../assets/olliefy/loading.jpg" width="22%" alt="Splash & Onboarding" />
+</p>

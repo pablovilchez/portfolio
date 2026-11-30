@@ -44,4 +44,9 @@ En este proyecto ejercí un rol híbrido como **Product Manager y Desarrollador 
 
 ## 🖼️ Capturas de Pantalla
 
-> *Capturas y enlaces directos a tiendas próximamente — más información en [olliefy.com](https://olliefy.com).*
+<p align="center">
+  <img src="../../assets/olliefy/map.jpg" width="22%" alt="Mapa de Spots" />
+  <img src="../../assets/olliefy/feed.jpg" width="22%" alt="Feed de Clips" />
+  <img src="../../assets/olliefy/marketplace.jpg" width="22%" alt="Marketplace de Material" />
+  <img src="../../assets/olliefy/loading.jpg" width="22%" alt="Pantalla de Inicio" />
+</p>

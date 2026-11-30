@@ -45,7 +45,16 @@ The project is architected as a **Dart monorepo** comprising the mobile client (
 
 ## 🖼️ Screenshots
 
-> *Screenshots coming soon — meanwhile, you can preview the live app directly on the [App Store](https://apps.apple.com/app/join-the-pool/id6768427551) and [Google Play](https://play.google.com/store/apps/details?id=app.jointhepool.pool).*
+<p align="center">
+  <img src="../assets/join_the_pool/dashboard.jpg" width="28%" alt="Dashboard" />
+  <img src="../assets/join_the_pool/pool_screen.jpg" width="28%" alt="Pool Detail" />
+  <img src="../assets/join_the_pool/want_screen.jpg" width="28%" alt="Wishlist / Wants" />
+</p>
+<p align="center">
+  <img src="../assets/join_the_pool/calendar.jpg" width="28%" alt="Calendar" />
+  <img src="../assets/join_the_pool/friend_profile.jpg" width="28%" alt="Friend Profile" />
+  <img src="../assets/join_the_pool/requests.jpg" width="28%" alt="Friend Requests" />
+</p>
 
 ---
 

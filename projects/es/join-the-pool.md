@@ -45,7 +45,16 @@ Está diseñada como un **monorepo en Dart** compuesto por la app móvil (`pool_
 
 ## 🖼️ Capturas de Pantalla
 
-> *Capturas próximamente — mientras tanto, puedes ver la app publicada en [App Store](https://apps.apple.com/app/join-the-pool/id6768427551) y [Google Play](https://play.google.com/store/apps/details?id=app.jointhepool.pool).*
+<p align="center">
+  <img src="../../assets/join_the_pool/dashboard.jpg" width="28%" alt="Dashboard" />
+  <img src="../../assets/join_the_pool/pool_screen.jpg" width="28%" alt="Detalle del Pool" />
+  <img src="../../assets/join_the_pool/want_screen.jpg" width="28%" alt="Lista de Deseos" />
+</p>
+<p align="center">
+  <img src="../../assets/join_the_pool/calendar.jpg" width="28%" alt="Calendario" />
+  <img src="../../assets/join_the_pool/friend_profile.jpg" width="28%" alt="Perfil de Amigo" />
+  <img src="../../assets/join_the_pool/requests.jpg" width="28%" alt="Solicitudes" />
+</p>
 
 ---
 

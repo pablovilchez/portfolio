@@ -6,9 +6,9 @@
   <img src="./assets/banner.svg" width="100%" alt="Pablo Vílchez — Full-Stack & Flutter Engineer" />
 </p>
 
-Software engineer specialized in designing, building, and shipping production **Flutter** apps and **Dart / Serverpod** backends for **iOS, Android, Desktop, and Web**. Trained at **42 Málaga** with a strong foundation in systems programming, networking, and clean architecture.
+Software engineer specialized in designing, building, and shipping production **Flutter** apps and **Dart / Serverpod** backends for **iOS, Android, and Desktop**. Trained at **42 Málaga** with a strong foundation in systems programming, networking, and clean architecture.
 
-Founder of **[Mysticode](https://pablovilchez.github.io/mysticode/)**, an independent studio for publishing cross-platform Flutter apps, alongside lead engineering and product work on external mobile and web applications.
+Founder of **[Mysticode](https://pablovilchez.github.io/mysticode/)**, an independent studio for publishing cross-platform Flutter apps, alongside lead engineering and product roles on external production mobile apps.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pablo_Vílchez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pablo-vilchez-dev)
 [![GitHub](https://img.shields.io/badge/GitHub-pablovilchez-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pablovilchez)
@@ -32,80 +32,57 @@ Founder of **[Mysticode](https://pablovilchez.github.io/mysticode/)**, an indepe
 
 ---
 
-## ⭐ Featured Production Apps (Published on Stores)
+## ⭐ Featured Projects
 
-### 1. Mi Fortitú — Companion Ecosystem for 42 Students *(Mysticode)*
+Click any project cover to explore the full case study, architecture, and screenshot gallery.
 
-Full-stack mobile platform built for the **42 Network** student community. Evolved from an initial Flutter prototype into a production **100% Dart Full-Stack** ecosystem powered by **Serverpod 4**, featuring a web backoffice, interactive cluster maps, student clubs, gamification, and multi-language support (EN / ES / FR).
-
-<p align="center">
-  <img src="./assets/mi_fortitu/dashboard.png" width="22%" alt="Mi Fortitú Dashboard" />
-  <img src="./assets/mi_fortitu/clusters.png" width="22%" alt="Mi Fortitú Cluster Map" />
-  <img src="./assets/mi_fortitu/calendar.png" width="22%" alt="Mi Fortitú Calendar" />
-  <img src="./assets/mi_fortitu/friends.png" width="22%" alt="Mi Fortitú Friends" />
-</p>
-
-- **Stack:** Flutter, Serverpod 4 (Dart Backend), PostgreSQL, Redis, BLoC/Cubit, GoRouter, GetIt, 42 OAuth2.
-- **Status:** Live on iOS & Android (`v2.3.0`).
-- **Links:**
-  [![App Store](https://img.shields.io/badge/App_Store-Download-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/app/id6774077078)
-  [![Google Play](https://img.shields.io/badge/Google_Play-Download-01875F?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.mysticodeapps.mi_fortitu)
-  · **[Read Full Case Study →](./projects/mi-fortitu.md)**
-
----
-
-### 2. Join the Pool — Social Group Gifting & Collective Pools
-
-Full-stack mobile application and Flutter Admin panel designed to organize group gifts and shared pools with friends (*"The best gifts, together!"*). Includes real-time updates, in-app payments, social feed, friend management, deep links, push notifications, and OTA updates with Shorebird.
-
-- **Role:** Full-Stack Flutter & Serverpod Developer *(external product — not a Mysticode app)*.
-- **Stack:** Flutter, Serverpod 4, Flutter Admin Panel, PostgreSQL, Firebase Messaging, Apple & Google Sign-In, WebSockets, Shorebird, Deep Links (`jointhepool.app`).
-- **Status:** Live on iOS & Android (`v1.4.0`).
-- **Links:**
-  [![App Store](https://img.shields.io/badge/App_Store-Download-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/app/join-the-pool/id6768427551)
-  [![Google Play](https://img.shields.io/badge/Google_Play-Download-01875F?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=app.jointhepool.pool)
-  [![Website](https://img.shields.io/badge/Web-jointhepool.app-2563EB?style=flat-square&logo=google-chrome&logoColor=white)](https://jointhepool.app)
-  · **[Read Full Case Study →](./projects/join-the-pool.md)**
-
----
-
-### 3. Olliefy — Social Platform for Skateboarders
-
-Mobile social community built specifically for skateboarders to discover and share skate spots, upload video clips, join community challenges, and buy or sell skate gear.
-
-- **Role:** Product Manager & Lead Developer *(external product — not a Mysticode app)*.
-- **Status:** Live on Google Play & App Store.
-- **Links:**
-  [![Website](https://img.shields.io/badge/Web-olliefy.com-111827?style=flat-square&logo=google-chrome&logoColor=white)](https://olliefy.com)
-  · **[Read Full Case Study →](./projects/olliefy.md)**
-
----
-
-## 🖥️ Desktop & Web Projects
-
-### FatumLink Cthulhu — Cross-Platform RPG Campaign & Session Director
-
-Desktop application (macOS, Windows, Linux) for Game Masters running *Call of Cthulhu* tabletop RPG sessions. Built with **Flutter Desktop** and **Drift (SQLite)**, featuring a full campaign/location manager, clue & event checklists, compendium (investigators, NPCs, creatures, items, vehicles), integrated dice roller, YAML adventure importer, and multi-language support.
-
-<p align="center">
-  <img src="./assets/fatumlink_cthulhu/menu.jpg" width="32%" alt="FatumLink Main Menu" />
-  <img src="./assets/fatumlink_cthulhu/game_table.jpg" width="32%" alt="FatumLink Game Table" />
-  <img src="./assets/fatumlink_cthulhu/investigator.jpg" width="32%" alt="FatumLink Investigator Sheet" />
-</p>
-
-- **Stack:** Flutter Desktop, Dart, BLoC, Drift (SQLite), GoRouter, GetIt, fpdart, YAML.
-- **Status:** Active Development.
-- **[Read Full Case Study →](./projects/fatumlink-cthulhu.md)**
-
----
-
-### Mente Habitable — Editorial One-Page Website & Brand Identity
-
-Responsive editorial one-page website designed and coded from scratch in semantic **HTML5, CSS3, and vanilla JavaScript** (zero frameworks). Created for a personal outreach project focused on talks, workshops, and practical mindfulness, balancing typography, calm visual hierarchy, and clear conversion paths for cultural spaces and centers.
-
-- **Stack:** HTML5, CSS3 (Custom Properties & Responsive Grid), Vanilla JavaScript, UX/Copywriting Architecture.
-- **Status:** Completed *(awaiting custom domain launch)*.
-- **[Read Full Case Study →](./projects/mente-habitable.md)**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./projects/mi-fortitu.md">
+        <img src="./assets/covers/mi-fortitu.jpg" width="100%" alt="Mi Fortitú" />
+      </a>
+      <br/><br/>
+      <b>Mi Fortitú</b> · <i>Mysticode · Live v2.3</i><br/>
+      Full-stack mobile companion ecosystem for 42 Network students with Serverpod 4, PostgreSQL, 42 OAuth2, live cluster maps, and web backoffice.<br/><br/>
+      <a href="https://apps.apple.com/app/id6774077078"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a>
+      <a href="https://play.google.com/store/apps/details?id=com.mysticodeapps.mi_fortitu"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=google-play&logoColor=white" alt="Google Play"/></a>
+      · <a href="./projects/mi-fortitu.md"><b>Case Study →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./projects/join-the-pool.md">
+        <img src="./assets/covers/join-the-pool.jpg" width="100%" alt="Join the Pool" />
+      </a>
+      <br/><br/>
+      <b>Join the Pool</b> · <i>External Product · Live v1.4</i><br/>
+      Full-stack social group gifting & shared pools app with Flutter, Serverpod 4, Flutter Admin panel, payments, push notifications, and Shorebird OTA.<br/><br/>
+      <a href="https://apps.apple.com/app/join-the-pool/id6768427551"><img src="https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white" alt="App Store"/></a>
+      <a href="https://play.google.com/store/apps/details?id=app.jointhepool.pool"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=google-play&logoColor=white" alt="Google Play"/></a>
+      · <a href="./projects/join-the-pool.md"><b>Case Study →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./projects/olliefy.md">
+        <img src="./assets/covers/olliefy.jpg" width="100%" alt="Olliefy" />
+      </a>
+      <br/><br/>
+      <b>Olliefy</b> · <i>PM &amp; Lead Developer · Live on Stores</i><br/>
+      Social community platform for skateboarders featuring spot discovery maps, video clips feed, challenges, and a peer-to-peer gear marketplace.<br/><br/>
+      <a href="https://olliefy.com"><img src="https://img.shields.io/badge/olliefy.com-111827?style=flat-square&logo=google-chrome&logoColor=white" alt="Olliefy Website"/></a>
+      · <a href="./projects/olliefy.md"><b>Case Study →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./projects/fatumlink-cthulhu.md">
+        <img src="./assets/covers/fatumlink-cthulhu.jpg" width="100%" alt="FatumLink Cthulhu" />
+      </a>
+      <br/><br/>
+      <b>FatumLink Cthulhu</b> · <i>Flutter Desktop · Active Dev</i><br/>
+      Cross-platform desktop director (macOS, Windows, Linux) for <i>Call of Cthulhu</i> RPG sessions with Drift/SQLite v4, campaigns, clues, compendium, and YAML importer.<br/><br/>
+      <a href="./projects/fatumlink-cthulhu.md"><b>Case Study →</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -116,14 +93,18 @@ Core engineering projects developed at **42 Málaga**, covering low-level system
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/transcendence/transcendence_01.png" width="100%" alt="Transcendence"/>
+      <a href="./projects/transcendence.md">
+        <img src="./assets/transcendence/transcendence_01.png" width="100%" alt="Transcendence"/>
+      </a>
       <br/>
       <b>Transcendence</b><br/>
       Real-time multiplayer Pong web platform with tournaments, chat, and blockchain score recording. <b>Python/Django, JavaScript, Solidity, PostgreSQL, WebSockets, Docker.</b><br/>
       <a href="./projects/transcendence.md">View Details →</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/webserv/webserv_01.png" width="100%" alt="Webserv"/>
+      <a href="./projects/webserv.md">
+        <img src="./assets/webserv/webserv_01.png" width="100%" alt="Webserv"/>
+      </a>
       <br/>
       <b>Webserv</b><br/>
       HTTP/1.1 web server built from scratch in <b>C++</b> with non-blocking I/O (<code>poll</code>), CGI execution, and Nginx-inspired configuration.<br/>
@@ -132,14 +113,18 @@ Core engineering projects developed at **42 Málaga**, covering low-level system
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/inception/inception_01.png" width="100%" alt="Inception"/>
+      <a href="./projects/inception.md">
+        <img src="./assets/inception/inception_01.png" width="100%" alt="Inception"/>
+      </a>
       <br/>
       <b>Inception</b><br/>
       Containerized multi-service infrastructure (Nginx, MariaDB, WordPress, Redis) built from scratch with <b>Docker, Docker Compose, and Bash</b>.<br/>
       <a href="./projects/inception.md">View Details →</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/cub3d/cub3d_01.gif" width="100%" alt="Cub3D"/>
+      <a href="./projects/cub3d.md">
+        <img src="./assets/cub3d/cub3d_01.gif" width="100%" alt="Cub3D"/>
+      </a>
       <br/>
       <b>Cub3D</b><br/>
       Minimalistic 3D raycasting engine built from scratch in <b>C</b> using MiniLibX, inspired by Wolfenstein 3D.<br/>
@@ -148,7 +133,7 @@ Core engineering projects developed at **42 Málaga**, covering low-level system
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <b>ft_hangouts</b> — Mobile contacts & SMS messaging app built with <b>Flutter, Dart, BLoC, and Native Device APIs</b> as part of the 42 mobile specialization.
+      <b>ft_hangouts</b> — Mobile contacts &amp; SMS messaging app built with <b>Flutter, Dart, BLoC, and Native Device APIs</b> as part of the 42 mobile specialization.
       <a href="./projects/hangouts.md">View Details →</a>
     </td>
   </tr>
